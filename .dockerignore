@@ -1,0 +1,12 @@
+.git
+.gitignore
+__pycache__
+*.pyc
+*.png
+result*.json
+stas-kate*.json
+stats.json
+stats.txt
+sample.json
+sample.txt
+out/

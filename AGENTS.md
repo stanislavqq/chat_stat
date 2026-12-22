@@ -11,6 +11,10 @@
 - `stopwords.txt` — строго по одному слову на строку (несколько слов в строке ломали фильтрацию); влияет только на `words` в JSON, не на график.
 - `.gitignore` исключает экспорты (`result*.json`, `stas-kate*.json`), `*.png`, `stats.txt/json`, `sample.txt/json`: не коммитить исходные экспорты и сгенерированные картинки/отчёты. При изменении рендера перегенерировать `stats.*` и `sample.*` вместе.
 
+## Docker
+- `docker compose run --build --rm stats`: экспорт из каталога проекта в `/data:ro`, результат в `./out` (`OUT_DIR`), переменные `INPUT`, `YEAR`, `OUTPUT`, `TOPICS`, `AUTHORS`, `WIDTH`, `THEME`, `BAR_CHAR`, `UID`, `GID`.
+- `Dockerfile` копирует только исходники (экспорты не попадают в образ), ставит `Pillow` и `fonts-dejavu-core`; контейнер работает от root, а `docker-entrypoint.sh` после генерации делает `chown -R ${UID:-1000}:${GID:-1000} /out`, чтобы файлы не оставались root-владельцами на хосте.
+
 ## Git
 - Remote `git@github.com:stanislavqq/chat_stat.git`, ветка `main`; HTTPS-авторизация не работает, только SSH.
 - Локальный `.git/config`: `commit.gpgsign=false`, `user.email=stanislavqq@yandex.ru` (глобальная подпись ключом в этом проекте отключена).

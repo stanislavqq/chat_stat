@@ -9,6 +9,9 @@ stats.txt
 sample.json
 sample.txt
 
+# Выходная директория docker-compose
+/out/
+
 # Python
 __pycache__/
 *.py[cod]

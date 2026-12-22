@@ -1,0 +1,36 @@
+# Переменные окружения (все необязательные):
+#   YEAR=2026 INPUT=result.json OUTPUT=stats.png TOPICS=3 AUTHORS=3
+#   WIDTH=1600 THEME=green BAR_CHAR=█ OUT_DIR=./out UID=1000 GID=1000
+# Экспорт читается из каталога проекта (смонтирован в /data только для чтения),
+# результат пишется в ./out (смонтирован в /out) от имени хостового пользователя.
+services:
+  stats:
+    build: .
+    image: chat-stat:local
+    environment:
+      UID: ${UID:-1000}
+      GID: ${GID:-1000}
+    command:
+      - -i
+      - /data/${INPUT:-result.json}
+      - -y
+      - ${YEAR:-2026}
+      - -o
+      - /out/${OUTPUT:-stats.png}
+      - --txt-out
+      - /out/stats.txt
+      - --json-out
+      - /out/stats.json
+      - --top-topics
+      - ${TOPICS:-3}
+      - --top-authors
+      - ${AUTHORS:-3}
+      - --width
+      - ${WIDTH:-1600}
+      - --theme
+      - ${THEME:-green}
+      - --bar-char
+      - ${BAR_CHAR:-█}
+    volumes:
+      - .:/data:ro
+      - ${OUT_DIR:-./out}:/out
