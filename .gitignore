@@ -1,0 +1,14 @@
+# Экспорты Telegram и исходные данные
+result*.json
+stas-kate*.json
+
+# Сгенерированные изображения и отчёты
+*.png
+stats.json
+stats.txt
+sample.json
+sample.txt
+
+# Python
+__pycache__/
+*.py[cod]
