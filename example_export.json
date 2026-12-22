@@ -1,0 +1,167 @@
+{
+  "name": "Тестовый чат",
+  "type": "personal_chat",
+  "id": 1,
+  "messages": [
+    {
+      "id": 1,
+      "type": "message",
+      "date": "2026-01-05T10:00:00",
+      "date_unixtime": "1767607200",
+      "from": "Ilia",
+      "from_id": "user1",
+      "text": "С Новым годом! 🎉",
+      "text_entities": [
+        {
+          "type": "plain",
+          "text": "С Новым годом! 🎉"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "message",
+      "date": "2026-01-18T14:30:00",
+      "date_unixtime": "1768746600",
+      "from": "Александр",
+      "from_id": "user2",
+      "text": "Новая нейросеть помогает писать код на Python",
+      "text_entities": [
+        {
+          "type": "plain",
+          "text": "Новая нейросеть помогает писать "
+        },
+        {
+          "type": "text_link",
+          "text": "код на Python",
+          "href": "https://example.com/python"
+        },
+        {
+          "type": "custom_emoji",
+          "text": "🤖",
+          "document_id": "123"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "message",
+      "date": "2026-02-03T09:15:00",
+      "date_unixtime": "1770110100",
+      "from": "Ilia",
+      "from_id": "user1",
+      "text": "Цена подорожника выросла до 65 рублей",
+      "text_entities": [
+        {
+          "type": "plain",
+          "text": "Цена подорожника выросла до 65 рублей"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "message",
+      "date": "2026-02-14T18:20:00",
+      "date_unixtime": "1771093200",
+      "from": "Сергей",
+      "from_id": "user3",
+      "text": "Как продвинуть проект в офисе и закрыть KPI?",
+      "text_entities": [
+        {
+          "type": "plain",
+          "text": "Как продвинуть проект в офисе и закрыть KPI?"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "type": "message",
+      "date": "2026-03-09T08:40:00",
+      "date_unixtime": "1773045600",
+      "from": "Александр",
+      "from_id": "user2",
+      "text": "В Петербурге сегодня сильный мороз и снег",
+      "text_entities": [
+        {
+          "type": "plain",
+          "text": "В Петербурге сегодня сильный мороз и снег"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "type": "message",
+      "date": "2026-03-21T20:05:00",
+      "date_unixtime": "1774123500",
+      "from": "Сергей",
+      "from_id": "user3",
+      "text": "Вечером пиво и шашлык, кто с нами?",
+      "text_entities": [
+        {
+          "type": "plain",
+          "text": "Вечером пиво и шашлык, кто с нами?"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "type": "message",
+      "date": "2026-07-11T16:10:00",
+      "date_unixtime": "1783786200",
+      "from": "Ilia",
+      "from_id": "user1",
+      "text": "Слушаем музыку и смотрим кино, прикольно 😂",
+      "text_entities": [
+        {
+          "type": "plain",
+          "text": "Слушаем музыку и смотрим кино, прикольно 😂"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "type": "message",
+      "date": "2026-07-28T12:00:00",
+      "date_unixtime": "1785240000",
+      "from": "Александр",
+      "from_id": "user2",
+      "text": "Психологи считают, что смирение — это не про самооценку",
+      "text_entities": [
+        {
+          "type": "plain",
+          "text": "Психологи считают, что смирение — это не про самооценку"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "type": "message",
+      "date": "2026-12-01T11:25:00",
+      "date_unixtime": "1796124300",
+      "from": "Сергей",
+      "from_id": "user3",
+      "text": "Новости: санкции и законы обсуждают все",
+      "text_entities": [
+        {
+          "type": "plain",
+          "text": "Новости: санкции и законы обсуждают все"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "type": "message",
+      "date": "2026-12-20T19:45:00",
+      "date_unixtime": "1797795900",
+      "from": "Ilia",
+      "from_id": "user1",
+      "text": "С днём рождения! Подарок уже готов 🎁",
+      "text_entities": [
+        {
+          "type": "plain",
+          "text": "С днём рождения! Подарок уже готов 🎁"
+        }
+      ]
+    }
+  ]
+}

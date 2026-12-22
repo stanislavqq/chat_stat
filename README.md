@@ -17,6 +17,12 @@
 python3 stats.py --input result.json --year 2026 --output stats.png
 ```
 
+Мини-пример экспорта на 10 тестовых сообщений лежит в `example_export.json`:
+
+```bash
+python3 stats.py -i example_export.json -y 2026 -o example.png
+```
+
 Пример с настройкой цветов и размеров:
 
 ```bash

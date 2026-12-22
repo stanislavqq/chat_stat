@@ -12,7 +12,7 @@ services:
       GID: ${GID:-1000}
     command:
       - -i
-      - /data/${INPUT:-result.json}
+      - /data/${INPUT:-example_export.json}
       - -y
       - ${YEAR:-2026}
       - -o
